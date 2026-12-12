@@ -36,4 +36,4 @@ LifeLine gives general first-aid information and is not a substitute for profess
 
 ## Licence
 MIT
-##Link for Lifeline: https://claude.ai/code/artifact/8544bbc1-5dd5-4f89-b0bd-7a8f63a272e7
+## Link for Lifeline: https://claude.ai/code/artifact/8544bbc1-5dd5-4f89-b0bd-7a8f63a272e7
